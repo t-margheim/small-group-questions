@@ -3,6 +3,10 @@
 A simple page that shows this meeting's questions on everyone's phone.
 The questions come from **`questions.md`**, the only file you ever need to edit.
 
+The page is at **https://questions.timothyomargheim.com**. The older
+`https://t-margheim.github.io/small-group-questions/` link redirects there, so QR codes printed
+with it still work.
+
 ## Updating the questions (from your phone or computer)
 
 1. Go to this repository on github.com and tap **`questions.md`**.
@@ -46,6 +50,10 @@ guest Wi‑Fi QR code.
 2. In the repository, go to **Settings → Pages**, set **Source** to "Deploy from a branch",
    pick **main** and **/ (root)**, and save.
 3. After a minute or two, the page is live at `https://<your-username>.github.io/<repo-name>/`.
+4. For a custom domain, first add a DNS `CNAME` record (here, `questions` → `t-margheim.github.io`,
+   in Netlify DNS). Then enter the domain in **Settings → Pages → Custom domain**, and tick
+   **Enforce HTTPS** once GitHub has issued the certificate. GitHub keeps the domain in the
+   `CNAME` file, so don't delete that file.
 
 ## For tinkering
 
